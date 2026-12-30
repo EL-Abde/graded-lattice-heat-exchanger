@@ -9,8 +9,6 @@ A small end-to-end pipeline to find where a lattice heat exchanger should be thi
 
 **Result, verified in OpenFOAM:** +7% heat removed at the same pressure drop, or −27% pressure drop for the same heat, compared with uniform lattices.
 
-Project page: https://el-abde.github.io/#graded-lattice
-
 ## Uniform and optimised lattice
 
 ![Temperature in the uniform lattice](figures/uniform.png)

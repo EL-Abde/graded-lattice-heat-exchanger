@@ -52,7 +52,7 @@ Red: worth thickening. Blue: better thinned.
 
 ## Code
 
-The source files will be added to this repository.
+The source code is not published yet.
 
 ## Author
 
